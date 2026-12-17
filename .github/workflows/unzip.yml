@@ -1,0 +1,20 @@
+name: Unzip Mod
+on:
+  push:
+    paths:
+      - 'mod.zip'
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o mod.zip
+          rm mod.zip
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git commit -m "Unzipped mod"
+          git push
