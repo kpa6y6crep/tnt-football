@@ -1,0 +1,30 @@
+<svg xmlns="http://w3.org" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- Фон (прозрачный, можно убрать или залить) -->
+  <!-- Основа головы (персиково-розовый) -->
+  <rect x="3" y="2" width="10" height="11" fill="#E8A283"/>
+  <rect x="4" y="1" width="8" height="1" fill="#D58B6D"/>
+  <!-- Уши -->
+  <rect x="1" y="4" width="2" height="5" fill="#D58B6D"/>
+  <rect x="1" y="5" width="1" height="4" fill="#B86F54"/>
+  <rect x="13" y="4" width="2" height="5" fill="#D58B6D"/>
+  <rect x="14" y="5" width="1" height="4" fill="#B86F54"/>
+  <!-- Тени на лбу -->
+  <rect x="4" y="3" width="8" height="1" fill="#D58B6D"/>
+  <rect x="5" y="5" width="6" height="1" fill="#C4785B"/>
+  <!-- Глаза (белые зрачки в стиле пиглина) -->
+  <rect x="4" y="6" width="2" height="2" fill="#4A251B"/>
+  <rect x="4" y="6" width="1" height="1" fill="#FFFFFF"/>
+  <rect x="10" y="6" width="2" height="2" fill="#4A251B"/>
+  <rect x="11" y="6" width="1" height="1" fill="#FFFFFF"/>
+  <!-- Пятачок -->
+  <rect x="5" y="8" width="6" height="4" fill="#D58B6D"/>
+  <rect x="6" y="8" width="4" height="3" fill="#B86F54"/>
+  <!-- Ноздри -->
+  <rect x="6" y="9" width="1" height="2" fill="#592C20"/>
+  <rect x="9" y="9" width="1" height="2" fill="#592C20"/>
+  <!-- Клыки -->
+  <rect x="4" y="10" width="1" height="2" fill="#FFF8DC"/>
+  <rect x="11" y="10" width="1" height="2" fill="#FFF8DC"/>
+  <!-- Подбородок -->
+  <rect x="5" y="12" width="6" height="1" fill="#B86F54"/>
+</svg>

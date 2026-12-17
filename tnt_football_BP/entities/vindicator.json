@@ -1,0 +1,65 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:vindicator",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": [ "vindicator", "monster", "illager", "mob" ] },
+      "minecraft:health": { "value": 24, "max": 24 },
+      "minecraft:collision_box": { "width": 0.6, "height": 1.95 },
+      "minecraft:movement": { "value": 0.35 },
+      "minecraft:navigation.walk": { "can_path_over_water": true },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:can_climb": {},
+      "minecraft:persistent": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": true, "is_pushable_by_piston": true },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "on_damage": {
+              "filters": { "all_of": [ { "test": "has_equipment", "subject": "other", "domain": "hand", "value": "minecraft:wooden_sword" } ] }
+            },
+            "deals_damage": true
+          },
+          {
+            "on_damage": {
+              "filters": { "all_of": [ { "test": "has_equipment", "subject": "other", "domain": "hand", "value": "minecraft:stone_sword" } ] }
+            },
+            "deals_damage": true
+          },
+          {
+            "on_damage": {
+              "filters": { "all_of": [ { "test": "has_equipment", "subject": "other", "domain": "hand", "value": "minecraft:iron_sword" } ] }
+            },
+            "deals_damage": true
+          },
+          {
+            "on_damage": {
+              "filters": { "all_of": [ { "test": "has_equipment", "subject": "other", "domain": "hand", "value": "minecraft:golden_sword" } ] }
+            },
+            "deals_damage": true
+          },
+          {
+            "on_damage": {
+              "filters": { "all_of": [ { "test": "has_equipment", "subject": "other", "domain": "hand", "value": "minecraft:diamond_sword" } ] }
+            },
+            "deals_damage": true
+          },
+          {
+            "on_damage": {
+              "filters": { "all_of": [ { "test": "has_equipment", "subject": "other", "domain": "hand", "value": "minecraft:netherite_sword" } ] }
+            },
+            "deals_damage": true
+          },
+          { "deals_damage": false }
+        ]
+      }
+    }
+  }
+}
